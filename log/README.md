@@ -14,6 +14,7 @@ File names: `YYYY-MM-DD-short-title.md`.
 ## Entries
 
 <!-- new-entry.sh adds new entries directly below this line -->
+- [2026-12-01 – Rim quotes: OZ vs Keizer](2026-12-01-rim-quotes-oz-vs-keizer.md)
 - [2026-11-24 – Concept report v2](2026-11-24-concept-report-v2.md)
 - [2026-11-12 – SimQ first version](2026-11-12-simq-first-version.md)
 - [2026-11-11 – Front upright V1 first draft](2026-11-11-front-upright-v1-first-draft.md)
