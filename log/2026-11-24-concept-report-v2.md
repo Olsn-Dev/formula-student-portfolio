@@ -1,6 +1,6 @@
 # 2026-11-24 – Concept report v2
 
-**Project:** [Uprights, wheels & tyres](../work/uprights-wheels/README.md) · **Time spent:** [TODO h]
+**Project:** [Uprights, wheels & tyres](../work/uprights-wheels/README.md) · **Time spent:** ~3 h
 
 ## What I did
 

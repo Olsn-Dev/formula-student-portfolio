@@ -1,6 +1,6 @@
 # 2026-10-08 – Assigned uprights, wheels and tyres
 
-**Project:** [Uprights, wheels & tyres](../work/uprights-wheels/README.md) · **Time spent:** [TODO h]
+**Project:** [Uprights, wheels & tyres](../work/uprights-wheels/README.md) · **Time spent:** ~1 h
 
 ## What I did
 

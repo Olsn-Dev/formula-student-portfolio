@@ -1,6 +1,6 @@
 # 2026-12-01 – Rim quotes: OZ vs Keizer
 
-**Project:** [Uprights, wheels & tyres](../work/uprights-wheels/README.md) · **Time spent:** [TODO h]
+**Project:** [Uprights, wheels & tyres](../work/uprights-wheels/README.md) · **Time spent:** ~2 h
 
 ## What I did
 

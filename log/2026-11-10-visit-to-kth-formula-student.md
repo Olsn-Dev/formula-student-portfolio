@@ -1,6 +1,6 @@
 # 2026-11-10 – Visit to KTH Formula Student
 
-**Project:** [Uprights, wheels & tyres](../work/uprights-wheels/README.md) · **Time spent:** [TODO h]
+**Project:** [Uprights, wheels & tyres](../work/uprights-wheels/README.md) · **Time spent:** ~3 h
 
 ## What I did
 

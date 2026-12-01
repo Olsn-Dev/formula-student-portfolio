@@ -1,6 +1,6 @@
 # 2026-11-12 – SimQ first version
 
-**Project:** [SimQ](../work/simq/README.md) · **Time spent:** [TODO h]
+**Project:** [SimQ](../work/simq/README.md) · **Time spent:** ~3 h
 
 ## What I did
 
