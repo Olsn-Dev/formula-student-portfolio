@@ -53,6 +53,7 @@ The short version for anyone skimming. Each item links to the full write-up.
 |---|---|---|
 | [Uprights, wheels & tyres](work/uprights-wheels/README.md) | 🟡 In progress | Front/rear uprights, rim and tyre selection, bearing sizing, interfaces |
 | [SimQ](work/simq/README.md) | 🟢 In use | Queue and tracker for the team's simulation requests |
+| [New team logo](work/ufs-logo/README.md) | 🔵 Proposed | Lion logo package (10 versions) designed for embroidery, print and screen |
 
 Status: 🔵 Planned · 🟡 In progress · 🟢 Done
 
@@ -70,6 +71,7 @@ See the [log index](log/README.md).
 - **Requirements & rules:** design to FS Rules 2027 (T2.5–T2.7, T10), interface coordination between groups
 - **Working with feedback & suppliers:** revising a design report after a 17-comment review, comparing suppliers (OZ, Keizer, Braid)
 - **Software development:** Rust, desktop GUI, distributed sync without a server, CI/CD with GitHub Actions
+- **Graphic design:** logo design for production (embroidery, print), brand guidelines
 - **Teamwork:** coordinating with suspension and brake groups, learning from other teams (KTH visit)
 
 ## Repository structure
